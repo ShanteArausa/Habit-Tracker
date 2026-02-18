@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Habit Tracker</h1>
+    </header>
+
+    <main>
+      <section id="habit-form">
+        <input type="text" id="habitInput" placeholder="Add new habit..." />
+        <button id="addHabitBtn" disabled>Add Habit</button>
+      </section>
+
+      <section>
+        <ul id="habitList"></ul>
+      </section>
+
+      <section id="filterButtons">
+        <button data-filter="all" class="active-filter">All</button>
+        <button data-filter="active">Active</button>
+        <button data-filter="completed">Completed</button>
+      </section>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
